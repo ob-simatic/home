@@ -1,0 +1,1 @@
+const t={İ:"I",ı:"i",Ş:"S",ş:"s",Ğ:"G",ğ:"g",Ü:"U",ü:"u",Ö:"O",ö:"o",Ç:"C",ç:"c"};function o(r){return r?String(r).replace(/[İıŞşĞğÜüÖöÇç]/g,e=>t[e]||e).trim().replace(/\s+/g,"-").replace(/[<>:"\/\\|?*]/g,"-").toLowerCase():""}export{o as f};
